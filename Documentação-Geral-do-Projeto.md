@@ -1,1 +1,2 @@
 # Documentação Geral do Projeto
+Bem vindo ao projeto Sic Financeiro. Este projeto se dedica a construção de uma plataforma onde seja possível a criação de um controle financeiro familiar ou pessoal. O objetivo desse sistema remete a resolver e responder os mais diversos questionamentos quando se tem uma vida financeira muito ativa ou muito movimentada da qual você precisa obter um controle para não perder o controle, ou precisa da gestão de um apoio a decisão de cada dia que se faz com relação aos custos, gastos e ganhos.
